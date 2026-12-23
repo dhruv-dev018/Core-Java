@@ -33,7 +33,7 @@ public class DataType {
 
         float a = 56.79f;
         double b = 123.79999098;
-        // by default data type in real number is Doublec
+        // by default data type in real number is Double
 
 
     }
