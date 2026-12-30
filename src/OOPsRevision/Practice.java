@@ -21,8 +21,8 @@ class Farmer{
         time = scanner.nextInt();
     }
     void  calculateSI(){
-       float si = (principleAmount*time*rateOfInterest) /100f;
-        System.out.println("Your Simple Interest is  : "+si);
+        simpleInterest = (principleAmount*time*rateOfInterest)/100.0f;
+        System.out.println("Your Simple Interest is  : "+simpleInterest);
     }
 }
 
